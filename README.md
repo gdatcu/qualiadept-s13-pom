@@ -1,5 +1,7 @@
 # QualiAdept QA Automation Bootcamp – Sesiunea 13: Page Object Model
 
+English version: https://github.com/gdatcu/qualiadept-s13-pom-en
+
 Repository-ul Sesiunii 13 (Modulul 6 – Arhitectură Premium & Scalabilitate): suita de teste mutată pe
 clase de pagină în TypeScript. `TaskTrackerPage` (locatori `readonly` creați în constructor, `goto()`,
 `addTask()`, `taskRow()`, `completeTask()`, `deleteTask()`), pagini noi întoarse de metode (`RaportPage`),

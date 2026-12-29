@@ -1,0 +1,12 @@
+{
+  // target ES2022 => useDefineForClassFields este implicit true.
+  // De aceea locatorii se creează în constructor (vezi cap. 5).
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noEmit": true,
+    "types": ["node"]
+  }
+}
